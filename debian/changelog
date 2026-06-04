@@ -1,3 +1,9 @@
+python-annotated-types (0.7.0-1+pexip24u1) pexip; urgency=medium
+
+  * Prepare Pexip packaging
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Thu, 04 Jun 2026 10:19:13 +0100
+
 python-annotated-types (0.7.0-1) unstable; urgency=medium
 
   * New upstream release.
